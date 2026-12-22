@@ -1,4 +1,4 @@
-# SHFL: Hierarchical Federated Learning
+# Hierarchical Federated Learning
 
 Code for the project on hierarchical federated learning. Devices train a small CNN on machine vibration data. Edge servers combine the device models, and a cloud server combines the edge models.
 
