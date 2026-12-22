@@ -1,0 +1,8 @@
+# Developed in late 2020 with TensorFlow 2.x / tf.keras (Keras 2) and Python 3.8.
+# Keras 3 (TensorFlow >= 2.16) may fail to load the bundled .h5 models, so stay below it.
+tensorflow>=2.4,<2.16
+numpy
+pandas
+tqdm
+requests
+requests-toolbelt

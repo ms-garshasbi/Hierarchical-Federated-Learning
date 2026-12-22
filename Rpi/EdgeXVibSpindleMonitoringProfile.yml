@@ -1,0 +1,21 @@
+# Copyright 2017 Dell Inc. All rights reserved.
+name: "Milling machine monitor profile"
+manufacturer: "OpenIoT Sadeq"
+model: "1.0"
+labels:
+    - "Milling Machine Profile"
+description: ""
+commands:
+  -
+    name: SpindleVibration
+    get:
+        path: "/api/v1/devices/{deviceId}/vibration_spindle"
+        responses:
+          -
+            code: "200"
+            description: ""
+            expectedValues: ["vibSpindle"]
+          -
+            code: "503"
+            description: "service unavailable"
+            expectedValues: ["error"]
